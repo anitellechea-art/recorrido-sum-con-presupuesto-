@@ -280,7 +280,7 @@ const PLAN={
 };
 const lab=k=>PLAN[k].anexo?`Anexo ${PLAN[k].n}`:`Rubro ${PLAN[k].n}`;
 const ORDER=Object.keys(PLAN);
-const pages=k=>Array.from({length:PLAN[k].p},(_,i)=>`planillas/${k}_${i+1}.jpg`);
+const pages=k=>Array.from({length:PLAN[k].p},(_,i)=>`${k}_${i+1}.jpg`);
 
 // i = info (abre ficha + planillas), n = navegación
 const SCENES={
